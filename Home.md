@@ -1,0 +1,1 @@
+Projeto sem fins lucrativos, que possui a finalidade de usar machine learning para identificar anomalias em sistemas de pagamento. Se informação é novo petróleo da internet, queremos estudar os dados para que eles sejam o novo ouro branco do universo.
